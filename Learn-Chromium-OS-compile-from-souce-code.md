@@ -271,7 +271,7 @@ Note:
 
 	A: ./build_image --board=${BOARD} --noenable_rootfs_verification test --adjust_part='STATE：+10G'
     
-## Links
+## Reference
    
 1. [How to build a dual system](https://bluesmilery.github.io/blogs/1509af3a/)
 2. [Build shadowsocks-libev from source code](https://github.com/shadowsocks/shadowsocks-libev)
