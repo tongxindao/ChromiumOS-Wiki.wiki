@@ -1,1 +1,1 @@
-Welcome to the ChromiumOS-Wiki wiki!
+Welcome to the ChromiumOS learning wiki!
