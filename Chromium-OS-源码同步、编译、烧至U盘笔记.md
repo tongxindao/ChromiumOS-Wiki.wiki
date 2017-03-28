@@ -120,11 +120,15 @@ ebuild的名称是： chromeos-base/chromiumos-assets
 服务器上git仓库的路径为： chromiumos/platform/chromiumos-assets
 您系统上源代码的路径是： src/platform/chromiumos-assets
 ```
->关于 ``` ebuild ``` 的知识看[这里](http://www.voidcn.com/tag/ebuild)
-关于 ``` Gentoo ``` 的知识看[这里](http://www.voidcn.com/blog/aceking10/cata/1751275/list-1.html)
+
+```
+关于ebuild的知识看[这里](http://www.voidcn.com/tag/ebuild)
+关于Gentoo的知识看[这里](http://www.voidcn.com/blog/aceking10/cata/1751275/list-1.html)
+```
 
 ##### 4.2.2 替换 ``` ${PACKAGE_NAME} ``` 下图片
 在Chroot下键入 ``` cros_workon --board=${BOARD} start ${PACKAGE_NAME} ``` ，将 ``` ${PACKAGE_NAME} ``` 替换成需要变更的软件包名称，我们这里改为 ``` chromeos-base/chromiumos-assets ```	从chroot外部运行以下命令 ``` proxychain4 repo sync ``` 同步源码（这一步表示还不是很懂）
+之后在Chroot内git clone与原开机动画尺寸、格式相同的图片并覆盖原有图片，重启虚拟机后即可发现改变。
 #### 4.3 利用 ``` cros deploy ``` 将修改的包部署到运行的虚拟机
 ``` cros deploy 127.0.0.1:9222 chromeos-base/chromiumos-assets ```
 > 注：
