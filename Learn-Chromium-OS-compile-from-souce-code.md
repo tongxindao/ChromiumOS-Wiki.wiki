@@ -2,7 +2,7 @@
 > Hardware & Broadband
 
 | Type | Hardware |
-| ---- | :------: |
+| :----: | :------: |
 | CPU  |  Quad-Core 2.5GHz |
 | RAM  | 8G |
 | Broadband | 50Mbps |
@@ -280,4 +280,4 @@ Note:
 5. [How to create Google API](http://www.chromium.org/developers/how-tos/api-keys)
 6. [Cross-terminal sudo](https://wiki.archlinux.org/index.php/Sudo_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)#.E8.B7.A8.E7.BB.88.E7.AB.AFsudo)
 7. [How to use cros deploy](https://www.chromium.org/chromium-os/build/cros-deploy)
-8. [Build Chromium for Chromium OS and Deploy to realdevice](https：//github.com/ds-hwang/wiki/wiki/Build-Chromium-for-Chromium-OS-and-Deploy-to-realdevice)
+8. [Build Chromium for Chromium OS and Deploy to realdevice](https://github.com/ds-hwang/wiki/wiki/Build-Chromium-for-Chromium-OS-and-Deploy-to-real-device)
