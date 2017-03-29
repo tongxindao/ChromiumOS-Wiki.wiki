@@ -37,7 +37,7 @@ A: 看[这里](http://www.afox.cc/archives/83)。
 
 Q: 无权限修改 `/etc/chrome_dev.conf` ?
 
-A: ``` root # mount -o remount,rw / ``` ，此方法同样适用登录激活。
+A: `root # mount -o remount,rw /` ，此方法同样适用登录激活时替换hosts。
 ### 3. 源码编译Chromium OS
 #### 3.1 获取Chromium OS源码
 通过 ``` sudo apt-get install git-core gitk git-gui curl ``` 安装依赖，之后配置 ``` git ```。
