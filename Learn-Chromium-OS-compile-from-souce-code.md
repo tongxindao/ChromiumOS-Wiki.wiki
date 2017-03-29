@@ -163,7 +163,11 @@ delete the previous configuration.Go to the “Add Entry,” select “Linux,”
 
  - Create Google API keys and creating chroot
 
- - [Create Google API](http://www.chromium.org/developers/how-tos/api-keys)
+	[Create Google API](http://www.chromium.org/developers/how-tos/api-keys). 
+
+	Q: readonly file `/etc/chrome_dev.conf` ?
+
+	A: ``` root # mount -o remount,rw / ``` ,This method also applies login activation.
 
  - create chroot
 
