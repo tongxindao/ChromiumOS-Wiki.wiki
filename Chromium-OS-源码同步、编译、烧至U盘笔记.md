@@ -153,7 +153,7 @@ adjust_part ='STATE：= 1G' --- 设置状态分区为1GB
 这里键入 ``` ./build_image --board=${BOARD} --noenable_rootfs_verification test --adjust_part='STATE:+10G' ```，这样我们的Chromium OS用户空间便增加10G，如果使用默认设置你会发现用户空间容量不足（约140MB）。
 ### 6. 后记
 目前仍然存问题
->通过U盘引导进入系统后在Chromebook上使用时，触摸板不能用。
+>通过U盘引导进入系统后在Chromebook上使用时，触摸板不能用。但在其他测试机上无问题。
 
 1. [Linux系统安装——Ubuntu16.04+Windows7双系统](https://bluesmilery.github.io/blogs/1509af3a/)
 2. [shadowsocks-libev官方教程](https://github.com/shadowsocks/shadowsocks-libev)
