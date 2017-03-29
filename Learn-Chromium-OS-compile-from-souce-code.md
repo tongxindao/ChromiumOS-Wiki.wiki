@@ -167,7 +167,7 @@ delete the previous configuration.Go to the “Add Entry,” select “Linux,”
 
 	Q: readonly file `/etc/chrome_dev.conf` ?
 
-	A: ``` root # mount -o remount,rw / ``` ,This method also applies login activation.
+	A: ``` root # mount -o remount,rw / ``` ,You can also use this method to replace the hosts file when logging in.
 
  - create chroot
 
